@@ -8,15 +8,15 @@
 <meta name="p:domain_verify" content="e9a46252af7f3795bec0abc561006c37" />
 <link rel="icon" href="data:," />
 <title>The Open Grove — A Home for Every Path</title>
-<meta name="description" content="A home on the web for pagans of every kind — Heathen and Wiccan, Druid and Hellenist, solitary or coven-raised. Daily wisdom, the Wheel, and the shop." />
+<meta name="description" content="The Open Grove is a site for all pagans — Heathen and Wiccan, Druid and Hellenist, solitary or coven-raised, lifelong or just beginning. Come as you are. The fire is already lit." />
 <meta property="og:title" content="The Open Grove — A Home for Every Path" />
-<meta property="og:description" content="A home on the web for pagans of every kind — Heathen and Wiccan, Druid and Hellenist, solitary or coven-raised. Daily wisdom, the Wheel, and the shop." />
+<meta property="og:description" content="The Open Grove is a site for all pagans — Heathen and Wiccan, Druid and Hellenist, solitary or coven-raised, lifelong or just beginning. Come as you are. The fire is already lit." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://the-open-grove.com/" />
 <meta property="og:image" content="https://the-open-grove.com/images/hero-stone-circle.webp" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="The Open Grove — A Home for Every Path" />
-<meta name="twitter:description" content="A home on the web for pagans of every kind — Heathen and Wiccan, Druid and Hellenist, solitary or coven-raised. Daily wisdom, the Wheel, and the shop." />
+<meta name="twitter:description" content="The Open Grove is a site for all pagans — Heathen and Wiccan, Druid and Hellenist, solitary or coven-raised, lifelong or just beginning. Come as you are. The fire is already lit." />
 <link rel="canonical" href="https://the-open-grove.com/" />
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-J2MFKQN4EV"></script>
@@ -110,6 +110,9 @@ nav{position:sticky;top:0;z-index:60;background:color-mix(in srgb, var(--bg) 94%
 .nav-links{margin-left:auto;display:flex;gap:2px;flex-wrap:wrap;font-family:"Alegreya Sans",sans-serif;font-size:.94rem;align-items:center}
 .nav-links a{color:var(--ink-soft);text-decoration:none;padding:12px 12px;border-radius:999px;display:inline-flex;align-items:center}
 .nav-links a:hover{background:var(--sage);color:var(--ink)}
+.nav-links a.nav-shop{background:var(--moss);color:#fdf8ea;font-weight:700}
+.nav-links a.nav-shop:hover{background:var(--moss);color:#fdf8ea;filter:brightness(1.14)}
+@media (prefers-color-scheme: dark){ .nav-links a.nav-shop{background:#33543a;color:#f5efdb} }
 .nav-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .nav-toggle{display:none}
 .nav-menu{display:flex;align-items:center;gap:14px;margin-left:auto}
@@ -429,7 +432,7 @@ html.hc .hero-glow,html.hc .hero-embers{display:none}
         <a href="share.html">Share a Recipe</a>
         <a href="about.html">About</a>
         <a href="policies.html">Policies</a>
-        <a href="shop.html">Shop</a>
+        <a class="nav-shop" href="https://shop.the-open-grove.com" target="_blank" rel="noopener">Shop</a>
         <a href="#join">Join</a>
         <a href="https://docs.google.com/forms/d/e/1FAIpQLSfAkGmgrnLDdnW2NTMyFmON5D89OcG5p64wi_QUcRXA9pnpcg/viewform" target="_blank" rel="noopener">Give feedback</a>
       </div>
@@ -461,11 +464,12 @@ html.hc .hero-glow,html.hc .hero-embers{display:none}
   </div>
   <div class="hero-text">
     <div class="wrap">
-      <h1>Every path is <em>welcome</em> in this grove.</h1>
-      <p class="lede">A home on the web for pagans of every kind — Heathen and Wiccan, Druid and Hellenist, the coven-raised and the solitary, the lifelong practitioner and the person who just felt something stir on a walk in the woods. Come as you are. The fire is already lit.</p>
+      <h1>A grove for <em>every</em> path.</h1>
+      <p class="lede">The Open Grove is a site for all pagans — Heathen and Wiccan, Druid and Hellenist, solitary or coven-raised, lifelong or just beginning. Come as you are. The fire is already lit.</p>
       <div class="hero-cta">
         <a class="btn btn-gold" href="wheel.html">Turn the Wheel of the Year</a>
-        <a class="btn btn-ghost" href="wisdom.html">Draw a rune for today</a>
+        <a class="btn btn-ghost" href="library/rune-of-the-day.html">Draw a rune for today</a>
+        <a class="btn btn-moss" href="https://shop.the-open-grove.com" target="_blank" rel="noopener">Visit the shop</a>
         <button class="btn btn-ghost" id="focus-open-2" type="button">Enter focus space</button>
       </div>
     </div>
@@ -490,7 +494,7 @@ html.hc .hero-glow,html.hc .hero-embers{display:none}
       <button type="button" id="hemi-s" aria-pressed="false">Southern Hemisphere</button>
     </div>
   </div>
-  <div class="daily-band"><strong>Today in the grove:</strong> <a href="wisdom.html#rune-card">Draw today's rune</a> <a href="wisdom.html#daily-message">Raven's Daily Message</a> <a href="this-week.html">This Week</a> <a href="wheel.html">Living Wheel</a></div>
+  <div class="daily-band"><strong>Today in the grove:</strong> <a href="library/rune-of-the-day.html">Draw today's rune</a> <a href="wisdom.html#daily-message">Raven's Daily Message</a> <a href="this-week.html">This Week</a> <a href="wheel.html">Living Wheel</a></div>
 </div>
 
 <!-- WELCOME -->
