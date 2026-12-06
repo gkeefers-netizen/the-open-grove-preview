@@ -411,6 +411,12 @@ html.hc .hero-glow,html.hc .hero-embers{display:none}
 .grove-veil-word{font-family:"Alegreya Sans",sans-serif;letter-spacing:.28em;text-transform:uppercase;font-size:.72rem;color:#e3c87e}
 @keyframes grove-moon-pulse{0%,100%{opacity:.75}50%{opacity:1}}
 @media (prefers-reduced-motion: reduce){.grove-veil{transition:none}.grove-veil-mark{animation:none}}
+/* Twinkle — a gentle Yule sparkle on the Atheling link. */
+.twinkle-link{animation:twinkle-glow 3s ease-in-out infinite}
+.twinkle-link::after{content:"✦";margin-left:.3em;font-size:.8em;color:#c9a227;animation:twinkle-star 3s ease-in-out infinite}
+@keyframes twinkle-glow{0%,100%{text-shadow:0 0 2px rgba(201,162,39,0)}50%{text-shadow:0 0 10px rgba(201,162,39,.75)}}
+@keyframes twinkle-star{0%,100%{opacity:.25}50%{opacity:1}}
+@media (prefers-reduced-motion: reduce){.twinkle-link,.twinkle-link::after{animation:none}}
 </style>
 <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
@@ -469,6 +475,7 @@ html.hc .hero-glow,html.hc .hero-embers{display:none}
         <a class="btn btn-gold" href="wheel.html">Turn the Wheel of the Year</a>
         <a class="btn btn-ghost" href="library/rune-of-the-day.html">Draw a rune for today</a>
         <a class="btn btn-moss" href="https://shop.the-open-grove.com" target="_blank" rel="noopener">Visit the shop</a>
+        <a class="btn btn-gold" href="things-we-like.html">Things We Like</a>
         <button class="btn btn-ghost" id="focus-open-2" type="button">Enter focus space</button>
       </div>
     </div>
@@ -495,6 +502,48 @@ html.hc .hero-glow,html.hc .hero-embers{display:none}
   </div>
   <div class="daily-band"><strong>Today in the grove:</strong> <a href="library/rune-of-the-day.html">Draw today's rune</a> <a href="wisdom.html#daily-message">Raven's Daily Message</a> <a href="this-week.html">This Week</a> <a href="wheel.html">Living Wheel</a></div>
 </div>
+
+<!-- START HERE — hub cards -->
+<section class="tight" id="start-here">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rule"></div>
+      <h2>Start here</h2>
+      <p>Four doors into the grove. Pick one and walk through.</p>
+    </div>
+    <div class="raven-grid">
+      <article class="raven-card">
+        <div class="raven-body">
+          <h3>This Week</h3>
+          <p>What the grove is doing this week.</p>
+          <p><a href="this-week.html">See this week &rarr;</a></p>
+        </div>
+      </article>
+      <article class="raven-card">
+        <div class="raven-body">
+          <h3>Deity Library</h3>
+          <p>Gods and goddesses, told straight from the sources.</p>
+          <p><a href="library/deities.html">Meet the gods &rarr;</a></p>
+        </div>
+      </article>
+      <article class="raven-card">
+        <div class="raven-body">
+          <h3>Ritual Recipes</h3>
+          <p>Short practices, most about five minutes.</p>
+          <p><a href="library/recipes.html">Begin a practice &rarr;</a></p>
+        </div>
+      </article>
+      <article class="raven-card">
+        <div class="raven-body">
+          <h3>Shop</h3>
+          <p>Norse and pagan designs, made to order.</p>
+          <p><a href="https://shop.the-open-grove.com" target="_blank" rel="noopener">Visit the shop &rarr;</a></p>
+        </div>
+      </article>
+    </div>
+    <p class="shop-note" style="margin-top:18px">Join the grove: new deity guides, recipes, and shop drops, once a week. <a href="#join">Join the weekly letter &rarr;</a></p>
+  </div>
+</section>
 
 <!-- WELCOME -->
 <section>
@@ -672,11 +721,74 @@ html.hc .hero-glow,html.hc .hero-embers{display:none}
       <article class="raven-card">
         <div class="raven-body">
           <h3>Things We Like</h3>
-          <p>Music, books, tools, and good finds the grove genuinely likes — recommendations, not ads. Starting with a Wytheville rock band and a Pulaski pet store, and growing by your suggestions.</p>
+          <p>Music, books, tools, and good finds the grove genuinely likes — recommendations, not ads. Seven picks so far — six local ones (a Wytheville rock band, a Pulaski pet store, a Floyd boutique, a Radford body shop, a Roanoke meadery, and Jessica&rsquo;s Avon shop) plus the flashlights we actually use — and growing by your suggestions.</p>
           <p><a href="things-we-like.html">See what we like &rarr;</a></p>
         </div>
       </article>
     </div>
+  </div>
+</section>
+
+<!-- THINGS WE LIKE -->
+<section class="tight" id="things-we-like">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rule"></div>
+      <h2>Things We Like</h2>
+      <p>Recommendations, not ads — nobody pays to be listed. Local picks from our corner of southwest Virginia — and tools we use ourselves — chosen because we like them.</p>
+    </div>
+    <div class="raven-grid">
+      <article class="raven-card">
+        <div class="raven-body">
+          <h3>Avon &mdash; Jessica Giles</h3>
+          <p>Jessica&rsquo;s Avon shop &mdash; beauty, bath and body, and holiday gifts. Campaign 25 is live now, with free shipping on orders $60+.</p>
+          <p><a href="https://www.avon.com/brochure?rep=jgiles4678" target="_blank" rel="noopener">Browse the brochure &rarr;</a></p>
+        </div>
+      </article>
+      <article class="raven-card">
+        <div class="raven-body">
+          <h3>Olight</h3>
+          <p>Solid, honest flashlights — the kind you reach for on a night walk, at the fire pit, or when the power goes out. We use them ourselves.</p>
+          <p><a href="https://www.olight.com" target="_blank" rel="noopener">olight.com &rarr;</a></p>
+        </div>
+      </article>
+      <article class="raven-card">
+        <div class="raven-body">
+          <h3>Atheling Meadworks</h3>
+          <p>A veteran-run meadery in Roanoke — their Shield Maiden mead took gold at the 2024 National Mead Crafters Competition.</p>
+          <p><a class="twinkle-link" href="https://athelingmead.com" target="_blank" rel="noopener">athelingmead.com &rarr;</a></p>
+        </div>
+      </article>
+      <article class="raven-card">
+        <div class="raven-body">
+          <h3>Dean&rsquo;s Body Shop</h3>
+          <p>A family collision shop in Radford, going on 45 years — they repaired the roof on our car, and treated us like people, not numbers.</p>
+          <p><a href="https://www.deansbodyshopradford.com" target="_blank" rel="noopener">Visit their site &rarr;</a></p>
+        </div>
+      </article>
+      <article class="raven-card">
+        <div class="raven-body">
+          <h3>Wings Tails &amp; Fins</h3>
+          <p>A Pulaski pet store for reptiles and exotics — with 10% off for veterans and service members.</p>
+          <p><a href="https://www.facebook.com/WTFpets/" target="_blank" rel="noopener">Facebook Page &rarr;</a></p>
+        </div>
+      </article>
+      <article class="raven-card">
+        <div class="raven-body">
+          <h3>Cordelia&rsquo;s Fine Goods</h3>
+          <p>A Floyd boutique of handcrafted gifts and home d&eacute;cor, made by Floyd County makers.</p>
+          <p><a href="https://www.facebook.com/1162645706923462" target="_blank" rel="noopener">Facebook Page &rarr;</a></p>
+        </div>
+      </article>
+      <article class="raven-card">
+        <div class="raven-body">
+          <h3>21 Blackbirds</h3>
+          <p>A rock n&rsquo; roll band from Wytheville — their first album, <em>Best Intentions</em>, is out now.</p>
+          <p><a href="https://www.facebook.com/21BlackbirdsOfficial/" target="_blank" rel="noopener">Facebook Page &rarr;</a></p>
+        </div>
+      </article>
+    </div>
+    <p style="margin-top:18px"><a class="btn btn-gold" href="things-we-like.html">See all things we like &rarr;</a></p>
   </div>
 </section>
 
@@ -691,7 +803,7 @@ html.hc .hero-glow,html.hc .hero-embers{display:none}
       <div>
         <div class="rule"></div>
         <h2 style="font-size:clamp(1.9rem,4.4vw,2.7rem)">Take a piece of the grove home</h2>
-        <p style="margin-top:12px">Our shop, <strong>OpenGroveGoods</strong> on Etsy, carries original woodcut-style Norse designs — carved-look prints made by the hands behind this grove. Each design comes on T-shirts, hoodies, mugs, and tote bags, printed to order when you ask for one. New: <a href="ravens.html">three Odin's Ravens designs</a>, drawn from the old poems.</p>
+        <p style="margin-top:12px">Our shop, <strong>OpenGroveGoods</strong> on Etsy, carries original woodcut-style Norse designs — carved-look prints made by the hands behind this grove. Each design comes on T-shirts, hoodies, mugs, and tote bags, printed to order when you ask for one. New: <a href="ravens.html">three Odin's Ravens designs</a>, drawn from the old poems. Our own clothing line, <a href="https://shop.the-open-grove.com/collections/hearth-heathen" target="_blank" rel="noopener">Hearth Heathen</a>, is embroidered everyday wear on our Shopify shop — the Algiz rune in gold thread. <em>Forn Siðr</em>, the old custom.</p>
         <p><a class="btn btn-moss" href="https://opengrovegoods.etsy.com?utm_source=the-open-grove.com&amp;utm_medium=website&amp;utm_campaign=index" target="_blank" rel="noopener">Visit OpenGroveGoods on Etsy</a></p>
         <div class="shop-designs" aria-label="Designs in the shop">
           <a class="design-chip" href="ravens.html">Huginn &amp; Muninn — the two ravens</a>
@@ -699,9 +811,10 @@ html.hc .hero-glow,html.hc .hero-embers{display:none}
           <a class="design-chip" href="library/heathenry.html">Mjölnir, Thor's hammer</a>
           <a class="design-chip" href="ravens.html">Valknut</a>
           <a class="design-chip" href="https://opengrovegoods.etsy.com/listing/4625014896/vegvisir-ravens-t-shirt-icelandic?utm_source=the-open-grove.com&amp;utm_medium=website&amp;utm_campaign=index" target="_blank" rel="noopener">Vegvísir, the wayfinder stave</a>
+          <a class="design-chip" href="https://shop.the-open-grove.com/collections/hearth-heathen" target="_blank" rel="noopener">Hearth Heathen — embroidered everyday wear</a>
         </div>
         <p><a href="shop.html">Browse the full shop &rarr;</a></p>
-        <p class="shop-note">Tees start at $24.99, hoodies at $42.99, mugs at $14.99, and totes at $19.99. Every order is handled through Etsy — browsing costs nothing, and the ravens would love the company.</p>
+        <p class="shop-note">Tees start at $24.99, hoodies at $42.99, mugs at $14.99, and totes at $19.99. Most orders are handled through Etsy — our Hearth Heathen clothing line is on Shopify. Browsing costs nothing, and the ravens would love the company.</p>
       </div>
     </div>
   </div>
